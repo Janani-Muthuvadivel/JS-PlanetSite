@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title><%- planet.name %></title>
+    <link rel="stylesheet" href="/css/planet.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;500;600;700&family=League+Spartan:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body style="--accent-color:<%= color %>">
+
+    <nav>
+        <h1>The Planets</h1>
+        <div class="planet-nav">
+            <a href="/mercury">Mercury</a>
+            <a href="/venus">Venus</a>
+            <a href="/earth">Earth</a>
+            <a href="/mars">Mars</a>
+            <a href="/jupiter">Jupiter</a>
+            <a href="/saturn">Saturn</a>
+            <a href="/uranus">Uranus</a>
+            <a href="/neptune">Neptune</a>
+        </div>
+    </nav>
+
+    <div class="main-container">
+
+        <div class="planet-visual">
+            <img id="planetImage" src="<%- planet.images.planet %>" />
+        </div>
+
+        <div class="planet-info">
+            <h1><%- planet.name %></h1>
+
+            <p id="contentText">
+                <%- planet.overview.content %>
+            </p>
+
+            <p class="source">
+                Source :
+                <a id="sourceLink" href="<%- planet.overview.source %>" target="_blank">
+                    Wikipedia
+                </a>
+            </p>
+
+            <div class="buttons">
+                <button id="overviewBtn" class="active">01 Overview</button>
+                <button id="structureBtn">02 Internal Structure</button>
+                <button id="geologyBtn">03 Surface Geology</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="stats">
+        <div>
+            <span>Rotation Time</span>
+            <strong><%- planet.rotation %></strong>
+        </div>
+        <div>
+            <span>Revolution Time</span>
+            <strong><%- planet.revolution %></strong>
+        </div>
+        <div>
+            <span>Radius</span>
+            <strong><%- planet.radius %></strong>
+        </div>
+        <div>
+            <span>Average Temp.</span>
+            <strong><%- planet.temperature %></strong>
+        </div>
+    </div>
+    <script src="planet.js"></script>
+    <script>
+        const planetData = <%- JSON.stringify(planet) %>;
+    </script>
+
+</body>
+
+</html>

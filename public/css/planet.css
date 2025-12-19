@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'League Spartan', Arial, sans-serif;
+    background-image: url("../assets/background-stars.svg");
+    background-color: #060525;
+    color: white;
+    --accent-color: #6f2ed6;
+  }
+  
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 40px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+
+  h1,h2,h3{
+    font-family: 'Antonio', sans-serif;
+  }
+  
+  nav h1 {
+    letter-spacing: 2px;
+    font-size: 32px;
+  }
+  
+  .planet-nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #c1c1c8;
+    font-size: 16px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  
+  .planet-nav a:hover {
+    color: var(--accent-color);
+  }
+  
+  .main-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 80px 12%;
+  }
+  
+  .planet-visual img {
+    width: 420px;
+  }
+  
+  .planet-info {
+    max-width: 350px;
+  }
+  
+  .planet-info h1 {
+    font-size: 72px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  
+  #contentText {
+    line-height: 1.7;
+    color: #bfbfcf;
+    margin-bottom: 20px;
+    font-size: 20px;
+  }
+  
+  .source {
+    font-size: 16px;
+    color: #bfbfcf;
+    margin-bottom: 30px;
+  }
+  
+  .source a {
+    color: #bfbfcf;
+    text-decoration: underline;
+  }
+  
+  .buttons button {
+    width: 100%;
+    padding: 14px 20px;
+    margin-bottom: 12px;
+  
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.25);
+    color: white;
+  
+    text-align: left;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+  
+  .buttons button:hover {
+    background: rgba(255,255,255,0.1);
+  }
+  
+  .buttons button.active {
+    background: var(--accent-color);
+    border-color: var(--accent-color);
+  }
+
+   .stats {
+    display: flex;
+    justify-content: center;   
+    gap: 50px;                 
+    padding-top: 60px;
+    padding-left: 16%;
+    padding-right: 16%;
+    margin-top: 20px;
+  }
+  
+  .stats div {
+    flex: 1;                  
+    max-width: 250px;          
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 20px;
+  }
+  
+  .stats span {
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #bfbfcf;
+    text-transform: uppercase;
+  }
+  
+  .stats strong {
+    display: block;
+    margin-top: 10px;
+    font-size: 28px;
+  }
+  
